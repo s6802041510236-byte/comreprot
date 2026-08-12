@@ -1,0 +1,256 @@
+{
+  "repairs": [
+    {
+      "id": "vqktyn3lsAs",
+      "customer": "john",
+      "device": "ASUS VivoBook 15",
+      "issue": "Does not power",
+      "price": 500,
+      "status": "In Repair"
+    },
+    {
+      "id": "f3oHe7_ERlU",
+      "customer": "peter",
+      "device": "shoter",
+      "issue": "Dont have a ....",
+      "price": 5000,
+      "status": "Ready for pickup",
+      "createdAt": "2026-08-12T18:43:13.708Z"
+    },
+    {
+      "id": "Fq-1v2VCb3M",
+      "customer": "peter",
+      "device": "shoter",
+      "issue": "Dont have a ....",
+      "price": 5000,
+      "status": "Ready for pickup",
+      "createdAt": "2026-08-12T18:43:15.096Z"
+    },
+    {
+      "id": "9UTB9SrBHjU",
+      "customer": "peter",
+      "device": "shoter",
+      "issue": "Dont have a ....",
+      "price": 5000,
+      "status": "Ready for pickup",
+      "createdAt": "2026-08-12T18:43:15.428Z"
+    },
+    {
+      "id": "50rQ90AsF_w",
+      "customer": "peter",
+      "device": "shoter",
+      "issue": "Dont have a ....",
+      "price": 5000,
+      "status": "Ready for pickup",
+      "createdAt": "2026-08-12T18:43:15.594Z"
+    },
+    {
+      "id": "FMhOsNj0mEQ",
+      "customer": "peter",
+      "device": "shoter",
+      "issue": "Dont have a ....",
+      "price": 5000,
+      "status": "Ready for pickup",
+      "createdAt": "2026-08-12T18:43:16.029Z"
+    },
+    {
+      "id": "iDmhwhpMcyc",
+      "customer": "peter",
+      "device": "shoter",
+      "issue": "Dont have a ....",
+      "price": 5000,
+      "status": "Ready for pickup",
+      "createdAt": "2026-08-12T18:43:17.018Z"
+    },
+    {
+      "id": "9l4DrYYEkm4",
+      "customer": "peter",
+      "device": "shoter",
+      "issue": "Dont have a ....",
+      "price": 5000,
+      "status": "Received",
+      "createdAt": "2026-08-12T18:43:21.311Z"
+    },
+    {
+      "id": "V8LgusY8rCA",
+      "customer": "adsd",
+      "device": "asda",
+      "issue": "sdasd",
+      "price": 444,
+      "status": "In Repair",
+      "createdAt": "2026-08-12T18:43:56.232Z"
+    },
+    {
+      "id": "h_p01vrptsI",
+      "customer": "adsd",
+      "device": "asda",
+      "issue": "sdasd",
+      "price": 444,
+      "status": "In Repair",
+      "createdAt": "2026-08-12T18:43:56.644Z"
+    },
+    {
+      "id": "WlYtvtXozvo",
+      "customer": "adsd",
+      "device": "asda",
+      "issue": "sdasd",
+      "price": 444,
+      "status": "In Repair",
+      "createdAt": "2026-08-12T18:43:57.351Z"
+    },
+    {
+      "id": "FyXmtQmsjYU",
+      "customer": "dasda",
+      "device": "asdsa",
+      "issue": "dasd",
+      "price": 55,
+      "status": "Received",
+      "createdAt": "2026-08-12T18:45:11.849Z"
+    },
+    {
+      "id": "BsGpnrpC4q0",
+      "customer": "dasda",
+      "device": "asdsa",
+      "issue": "dasd",
+      "price": 55,
+      "status": "Received",
+      "createdAt": "2026-08-12T18:45:12.447Z"
+    },
+    {
+      "id": "lOH7W8Wipu8",
+      "customer": "dasda",
+      "device": "asdsa",
+      "issue": "dasd",
+      "price": 55,
+      "status": "In Repair",
+      "createdAt": "2026-08-12T18:45:13.401Z"
+    },
+    {
+      "id": "Pp98XsMP-uc",
+      "customer": "dasda",
+      "device": "asdsa",
+      "issue": "dasd",
+      "price": 55,
+      "status": "In Repair",
+      "createdAt": "2026-08-12T18:45:19.394Z"
+    },
+    {
+      "id": "ZnCo2B_2lNA",
+      "customer": "dasda",
+      "device": "asdsa",
+      "issue": "dasd",
+      "price": 55,
+      "status": "In Repair",
+      "createdAt": "2026-08-12T18:45:22.408Z"
+    },
+    {
+      "id": "B5A9cNbbr-M",
+      "customer": "dasda",
+      "device": "asdsa",
+      "issue": "dasd",
+      "price": 55,
+      "status": "In Repair",
+      "createdAt": "2026-08-12T18:45:22.560Z"
+    },
+    {
+      "id": "GLWkroiiD8o",
+      "customer": "dasda",
+      "device": "asdsa",
+      "issue": "dasd",
+      "price": 55,
+      "status": "In Repair",
+      "createdAt": "2026-08-12T18:45:22.704Z"
+    },
+    {
+      "id": "-QnmnxVSQaE",
+      "customer": "dasda",
+      "device": "asdsa",
+      "issue": "dasd",
+      "price": 55,
+      "status": "In Repair",
+      "createdAt": "2026-08-12T18:45:22.855Z"
+    },
+    {
+      "id": "BzUcqVf59G4",
+      "customer": "dasda",
+      "device": "asdsa",
+      "issue": "dasd",
+      "price": 55,
+      "status": "In Repair",
+      "createdAt": "2026-08-12T18:45:22.982Z"
+    },
+    {
+      "id": "fn2Rp_JWjoQ",
+      "customer": "sada",
+      "device": "sdasd",
+      "issue": "asda",
+      "price": null,
+      "status": "Diagnosing",
+      "createdAt": "2026-08-12T18:49:08.122Z"
+    },
+    {
+      "id": "L1sHXCwxSVs",
+      "customer": "sada",
+      "device": "sdasd",
+      "issue": "asda",
+      "price": null,
+      "status": "Diagnosing",
+      "createdAt": "2026-08-12T18:49:08.577Z"
+    },
+    {
+      "id": "oXqYwbo_IQo",
+      "customer": "sada",
+      "device": "sdasd",
+      "issue": "asda",
+      "price": null,
+      "status": "Diagnosing",
+      "createdAt": "2026-08-12T18:49:08.732Z"
+    },
+    {
+      "id": "nlwJMw8nX4g",
+      "customer": "fsf",
+      "device": "asdasd",
+      "issue": "asda",
+      "price": 55,
+      "status": "Received",
+      "createdAt": "2026-08-12T18:50:13.092Z"
+    },
+    {
+      "id": "NPltswrDLEM",
+      "customer": "asdsa",
+      "device": "asdas",
+      "issue": "dasda",
+      "price": 55,
+      "status": "Received",
+      "createdAt": "2026-08-12T18:51:06.353Z"
+    },
+    {
+      "id": "pW_PFqQae24",
+      "customer": "asdsa",
+      "device": "asdas",
+      "issue": "dasda",
+      "price": 55,
+      "status": "Received",
+      "createdAt": "2026-08-12T18:51:06.782Z"
+    },
+    {
+      "id": "DTqKn3JyxQE",
+      "customer": "asdsa",
+      "device": "asdas",
+      "issue": "dasda",
+      "price": 55,
+      "status": "Received",
+      "createdAt": "2026-08-12T18:51:10.259Z"
+    },
+    {
+      "id": "PM-80gvOUrs",
+      "customer": "asdsa",
+      "device": "asdas",
+      "issue": "dasda",
+      "price": 55,
+      "status": "Received",
+      "createdAt": "2026-08-12T18:51:10.431Z"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

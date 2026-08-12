@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "axios-crud",
-    "slug": "axios-crud",
+    "name": "ByteCare Repair Dashboard",
+    "slug": "bytecare-repair-dashboard",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
